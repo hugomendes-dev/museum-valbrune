@@ -1,25 +1,27 @@
 # Muséum de Valbrune : site vitrine
 
-Projet de formation : intégration HTML5 / Bootstrap d'un site vitrine à partir de maquettes.
+Projet de formation réalisé en plusieurs étapes : intégration du site vitrine du Muséum de Valbrune, puis ajout de fonctionnalités interactives et dynamisation du contenu.
 
-## Auteur·rice
+## Auteur
 
 - Nom et prénom : Mendes Farias Hugo    
 - Formation (DWWM / CDA) : DWWM
 - Dates du projet : du 9 au 20 novembre 2026 
 
-## Palier atteint
+## Projet 1 : Intégration HTML5 / Bootstrap
+
+### Palier atteint
 
 - [X] Palier 1 : Socle
 - [X] Palier 2 : Standard
 - [ ] Palier 3 : Avancé
 
-## Dépôt GitHub
+### Dépôt GitHub
 
 - Adresse du dépôt : https://github.com/hugomendes-dev/museum-valbrune
 - Version de Bootstrap utilisée (relevée sur getbootstrap.com le jour du lancement) : 5.3.8
 
-## Tags du vendredi
+### Tags du vendredi
 
 |     Tag     |   Date   |   État du projet à cette date   |
 |-------------|----------|---------------------------------|
@@ -27,16 +29,16 @@ Projet de formation : intégration HTML5 / Bootstrap d'un site vitrine à partir
 | semaine-2   |20/11/2026| Toutes les étapes du palier 2 faites |                              
 | semaine-3   |          |                                 |
 
-## Lancer le projet
+### Lancer le projet
 
 
 1. Ouvrir le dossier museum-valbrune dans VS Code.
 2. Installer l'extension Live Server si elle n'est pas déjà installée.
 3. Ouvrir un fichier .html, puis cliquer sur « Go Live » en bas à droite de VS Code.
 
-## Lien de mise en ligne (palier 3)
+### Lien de mise en ligne (palier 3)
 
-## Questions posées au client et réponses obtenues
+### Questions posées au client et réponses obtenues
 
 Questions posées le 09/11/2026 :
 
@@ -68,7 +70,7 @@ R8 : Quelle année souhaitez-vous retenir pour la mise en ligne ?
 Lien « Agenda » dans la navigation : La page Agenda sera ajoutée plus tard au site. En attendant, que souhaitez-vous faire du lien « Agenda » ?
 - Affiché en texte, mais sans lien
 
-## Difficultés rencontrées et solutions trouvées
+### Difficultés rencontrées et solutions trouvées
 
 - Live Server ajoutait "-->" dans la page html : un commentaire du kit contenait </body>, ce qui perturbait le script injecté par Live Server. Solution : modifier ce commentaire.
 
@@ -87,7 +89,7 @@ Solution : comparer chaque page avec l'image de la maquette, les légendes, les 
 
 - Images des cartes étirées en hauteur : les images ne conservaient pas leurs proportions. Solution : ajouter la classe img-fluid pour adapter automatiquement leur hauteur à leur largeur.
 
-## Sources consultées
+### Sources consultées
 
 - Documentation officielle Bootstrap 5.3 : https://getbootstrap.com/docs/5.3/
 - MDN Web Docs : https://developer.mozilla.org/fr/
@@ -96,7 +98,7 @@ Solution : comparer chaque page avec l'image de la maquette, les légendes, les 
 - W3C : https://validator.w3.org/
 - WAVE : https://wave.webaim.org/
 
-## Déclaration d'usage d'outils d'IA
+### Déclaration d'usage d'outils d'IA
 
 J'ai utilisé Claude (Anthropic) pendant tout le projet, comme tuteur :
 
@@ -118,7 +120,7 @@ J'ai également utilisé Claude pour vérifier une partie de la checklist direct
 
 En dehors de ces cas, l'IA n'a produit ni le code ni les textes du site : les textes viennent des documents fournis et des réponses du client. Je sais expliquer tout ce que je rends.
 
-## Checklist de recette
+### Checklist de recette
 
 | # | Point de contrôle | OK ? | Commentaire |
 |---|---|---|---|

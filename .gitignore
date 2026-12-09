@@ -1,0 +1,6 @@
+# Dépendances npm (réinstallées avec npm install)
+node_modules/
+
+# Fichiers système
+.DS_Store
+Thumbs.db

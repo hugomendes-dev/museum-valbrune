@@ -6,7 +6,80 @@ Projet de formation réalisé en plusieurs étapes : intégration du site vitrin
 
 - Nom et prénom : Mendes Farias Hugo    
 - Formation (DWWM / CDA) : DWWM
-- Dates du projet : du 9 au 20 novembre 2026 
+- Dates des projets : 
+    - Projet 1 : du 9 au 20 novembre 2026 
+    - Projet 2 : du 8 décembre au 25 décembre 2026
+
+## Projet 2 : Interactivité et dynamisation du site
+
+### Palier atteint
+
+### Dépôt GitHub
+
+### Tags du vendredi
+
+### Choix technique : Sass ou Tailwind
+
+### Versions utilisées
+
+### Scripts npm
+
+### Lancer le projet
+
+### Questions posées au client et réponses obtenues
+
+Questions posées le 09/12/2026 :
+
+R10 : Charte éditoriale
+Je n'ai pas trouvé la charte éditoriale dans les documents. Pouvez-vous me la transmettre pour les messages d'erreur des formulaires de contact et de la lettre d'information ?
+Sinon, pouvez-vous me donner les messages à afficher pour :
+
+Nom non renseigné.
+E-mail vide ou invalide.
+Message vide ou trop court.
+Consentement non coché.
+E-mail de la lettre d'information vide ou invalide.
+- elle n'existe pas encore : 
+- "Ce champ est obligatoire." 
+- "Saisissez une adresse e-mail valide, par exemple nom@domaine.fr" 
+- "Votre message dépasse la longueur autorisée." 
+- "Merci d'accepter l'utilisation de vos données pour envoyer le formulaire."
+
+R11 : Longueur du message
+Pouvez-vous me communiquer le nombre maximum de caractères autorisés pour le message ?
+- 800
+
+R12 : Ordre des expositions temporaires
+Vous indiquez que les expositions temporaires doivent suivre « l'ordre habituel du Muséum ». Quel ordre souhaitez-vous ?
+
+Date de début : plus ancienne ou plus récente en premier.
+Date de fin : plus ancienne ou plus récente en premier.
+Ordre alphabétique.
+Ordre défini par le Muséum.
+- celle qui se termine le plus tôt en premier
+
+Nocturnes : Indicateur d'ouverture 
+Le bandeau annonce une nocturne gratuite chaque premier jeudi du mois jusqu'à 21 h, mais le fichier horaires.json indique une fermeture à 18 h le jeudi.
+Quelle information dois-je prendre en compte ?
+
+Suivre uniquement le JSON.
+Prendre en compte les nocturnes jusqu'à 21 h. Si oui, quelle est l'heure de la dernière entrée ?
+Le bandeau n'est-il plus à jour ?
+- c'est une exception le premier jeudi du mois 
+
+Confirmation de la lettre d'information 
+Sur la planche 1, le message de confirmation est indiqué entre crochets. Pouvez-vous me communiquer le texte exact à afficher après l'inscription ?
+- le même que pour le contact
+
+### Difficultés rencontrées et solutions trouvées
+
+### Sources consultées
+
+### Déclaration d'usage d'outils d'IA
+
+### Checklist de recette
+
+---
 
 ## Projet 1 : Intégration HTML5 / Bootstrap
 

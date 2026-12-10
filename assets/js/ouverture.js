@@ -156,20 +156,36 @@ function etatOuverture(date, horaires) {
   return "Dernière entrée passée, fermeture à " + minutesEnTexte(fermeture);
 }
 
-export function initOuverture() {
-  // Ces tests vérifient les cas du dossier sans dépendre de l'heure réelle.
-  console.log("Cas 1 :", etatOuverture(new Date("2026-12-08T09:00"), horaires));
-  console.log("Cas 2 :", etatOuverture(new Date("2026-12-08T15:00"), horaires));
-  console.log("Cas 3 :", etatOuverture(new Date("2026-12-08T17:30"), horaires));
-  console.log("Cas 4 :", etatOuverture(new Date("2026-12-08T18:30"), horaires));
-  console.log("Cas 5 :", etatOuverture(new Date("2026-12-12T18:00"), horaires));
-  console.log("Cas 6 :", etatOuverture(new Date("2026-12-13T20:00"), horaires));
-  console.log("Cas 7 :", etatOuverture(new Date("2026-12-14T11:00"), horaires));
-  console.log("Cas 8 :", etatOuverture(new Date("2026-12-25T11:00"), horaires));
-  console.log("Cas 9 :", etatOuverture(new Date("2026-12-31T20:00"), horaires));
+// Calcule et affiche l'état actuel du Muséum.
+function afficherOuverture(texte, pastille) {
+  const maintenant = new Date();
+  const message = etatOuverture(maintenant, horaires);
 
-  // Vérifie que seule la première nocturne du mois bénéficie de la fermeture à 21 h.
-  console.log("Nocturne 1 :", etatOuverture(new Date("2026-12-03T19:00"), horaires));
-  console.log("Nocturne 2 :", etatOuverture(new Date("2026-12-03T20:30"), horaires));
-  console.log("Nocturne 3 :", etatOuverture(new Date("2026-12-10T19:00"), horaires));
+  // textContent insère du texte sans interpréter de HTML.
+  texte.textContent = message;
+
+  if (message.startsWith("Ouvert")) {
+    pastille.textContent = "●";
+  } else {
+    pastille.textContent = "○";
+  }
+}
+
+// Initialise et actualise l'indicateur d'ouverture.
+export function initOuverture() {
+  const indicateur = document.querySelector("#etat-ouverture");
+
+  if (!indicateur) {
+    return;
+  }
+
+  const texte = indicateur.querySelector("#texte-etat-ouverture");
+  const pastille = indicateur.querySelector("#pastille-ouverture");
+
+  // Affiche immédiatement l'état pour ne pas faire attendre le visiteur une minute.
+  afficherOuverture(texte, pastille);
+
+  setInterval(() => {
+    afficherOuverture(texte, pastille);
+  }, 60000);
 }

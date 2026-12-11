@@ -14,9 +14,21 @@ Projet de formation réalisé en plusieurs étapes : intégration du site vitrin
 
 ### Palier atteint
 
+- [X] Palier 1 : Socle
+- [ ] Palier 2 : Standard
+- [ ] Palier 3 : Avancé
+
 ### Dépôt GitHub
 
+- Adresse du dépôt : https://github.com/hugomendes-dev/museum-valbrune
+
 ### Tags du vendredi
+
+|       Tag       |    Date    | État du projet à cette date |
+|-----------------|------------|-----------------------------|
+| p2-semaine-1    | 11/12/2026 | Palier 1 : Socle terminé    |
+| p2-semaine-2    |            |                             |
+| p2-semaine-3    |            |                             |
 
 ### Choix technique : Sass ou Tailwind
 
@@ -26,56 +38,54 @@ Projet de formation réalisé en plusieurs étapes : intégration du site vitrin
 
 ### Lancer le projet
 
+1. Ouvrir le dossier museum-valbrune dans VS Code.
+2. Installer l'extension Live Server si elle n'est pas déjà installée.
+3. Ouvrir un fichier .html, puis cliquer sur « Go Live » en bas à droite de VS Code.
+
 ### Questions posées au client et réponses obtenues
 
-Questions posées le 09/12/2026 :
+| Date | Question | Réponse |
+|---|---|---|
+| 09/12/26 | **R10 : Charte éditoriale**<br>Je n'ai pas trouvé la charte éditoriale dans les documents. Pouvez-vous me la transmettre pour les messages d'erreur des formulaires de contact et de la lettre d'information ?<br>Sinon, pouvez-vous me donner les messages à afficher pour :<br>- Nom non renseigné.<br>- E-mail vide ou invalide.<br>- Message vide ou trop court.<br>- Consentement non coché.<br>- E-mail de la lettre d'information vide ou invalide. | **Réponse :**<br>- elle n'existe pas encore :<br>- « Ce champ est obligatoire. »<br>- « Saisissez une adresse e-mail valide, par exemple nom@domaine.fr »<br>- « Votre message dépasse la longueur autorisée. »<br>- « Merci d'accepter l'utilisation de vos données pour envoyer le formulaire. » |
+| 09/12/26 | **R11 : Longueur du message**<br>Pouvez-vous me communiquer le nombre maximum de caractères autorisés pour le message ? | **Réponse :** « 800 » |
+| 09/12/26 | **R12 : Ordre des expositions temporaires**<br>Vous indiquez que les expositions temporaires doivent suivre « l'ordre habituel du Muséum ». Quel ordre souhaitez-vous ?<br>- Date de début : plus ancienne ou plus récente en premier.<br>- Date de fin : plus ancienne ou plus récente en premier.<br>- Ordre alphabétique.<br>- Ordre défini par le Muséum. | **Réponse :** « celle qui se termine le plus tôt en premier » |
+| 09/12/26 | **Nocturnes : Indicateur d'ouverture**<br>Le bandeau annonce une nocturne gratuite chaque premier jeudi du mois jusqu'à 21 h, mais le fichier horaires.json indique une fermeture à 18 h le jeudi.<br>Quelle information dois-je prendre en compte ?<br>- Suivre uniquement le JSON.<br>- Prendre en compte les nocturnes jusqu'à 21 h. Si oui, quelle est l'heure de la dernière entrée ?<br>- Le bandeau n'est-il plus à jour ? | **Réponse :** « c'est une exception le premier jeudi du mois »<br><br>Le client n'a pas précisé l'heure de la dernière entrée. J'ai donc appliqué la règle générale du fichier horaires.json : dernière entrée 45 minutes avant la fermeture, soit 20 h 15. |
+| 09/12/26 | **Confirmation de la lettre d'information**<br>Sur la planche 1, le message de confirmation est indiqué entre crochets. Pouvez-vous me communiquer le texte exact à afficher après l'inscription ? | **Réponse :** « le même que pour le contact » |
 
-R10 : Charte éditoriale
-Je n'ai pas trouvé la charte éditoriale dans les documents. Pouvez-vous me la transmettre pour les messages d'erreur des formulaires de contact et de la lettre d'information ?
-Sinon, pouvez-vous me donner les messages à afficher pour :
-
-Nom non renseigné.
-E-mail vide ou invalide.
-Message vide ou trop court.
-Consentement non coché.
-E-mail de la lettre d'information vide ou invalide.
-- elle n'existe pas encore : 
-- "Ce champ est obligatoire." 
-- "Saisissez une adresse e-mail valide, par exemple nom@domaine.fr" 
-- "Votre message dépasse la longueur autorisée." 
-- "Merci d'accepter l'utilisation de vos données pour envoyer le formulaire."
-
-R11 : Longueur du message
-Pouvez-vous me communiquer le nombre maximum de caractères autorisés pour le message ?
-- 800
-
-R12 : Ordre des expositions temporaires
-Vous indiquez que les expositions temporaires doivent suivre « l'ordre habituel du Muséum ». Quel ordre souhaitez-vous ?
-
-Date de début : plus ancienne ou plus récente en premier.
-Date de fin : plus ancienne ou plus récente en premier.
-Ordre alphabétique.
-Ordre défini par le Muséum.
-- celle qui se termine le plus tôt en premier
-
-Nocturnes : Indicateur d'ouverture 
-Le bandeau annonce une nocturne gratuite chaque premier jeudi du mois jusqu'à 21 h, mais le fichier horaires.json indique une fermeture à 18 h le jeudi.
-Quelle information dois-je prendre en compte ?
-
-Suivre uniquement le JSON.
-Prendre en compte les nocturnes jusqu'à 21 h. Si oui, quelle est l'heure de la dernière entrée ?
-Le bandeau n'est-il plus à jour ?
-- c'est une exception le premier jeudi du mois 
-
-Confirmation de la lettre d'information 
-Sur la planche 1, le message de confirmation est indiqué entre crochets. Pouvez-vous me communiquer le texte exact à afficher après l'inscription ?
-- le même que pour le contact
+**Remarque :** Le client a demandé d'utiliser le même message de confirmation que pour le formulaire de contact. J'ai remarqué que ce message parle de « message préparé », ce qui ne correspond pas exactement à une inscription à la lettre d'information. J'ai néanmoins conservé le texte demandé par le client.
 
 ### Difficultés rencontrées et solutions trouvées
 
+- Le compteur de caractères ne revenait pas à zéro après l'envoi du formulaire, même si les champs étaient réinitialisés. Solution : rappeler la fonction de mise à jour du compteur juste après formulaire.reset(), car la réinitialisation ne déclenche pas l'événement input.
+
+- Une accolade manquante dans un fichier JavaScript empêchait le module de se charger. Solution : vérifier la structure du code et s'assurer que chaque bloc est correctement fermé.
+
+- J'avais placé des lignes de test directement dans validation.js. Solution : utiliser la Console du navigateur pour effectuer les tests ponctuels, sans modifier le fichier de validation.
+
+- Le cadre du message de succès apparaissait vide dès le chargement de la page. Solution : ne pas prévoir d'encadré dans le HTML au chargement. C'est JavaScript qui ajoute la classe d'affichage du message au moment où le formulaire est validé avec succès.
+
+- L'indicateur d'ouverture devait gérer correctement les heures limites : à 10 h, le Muséum ouvre ; à 17 h 15, la dernière entrée est encore autorisée ; à 18 h, le Muséum est fermé. Solution : convertir les horaires en minutes pour effectuer les comparaisons et gérer correctement la limite de dernière entrée.
+
 ### Sources consultées
 
+- MDN Web Docs : https://developer.mozilla.org/fr/ (documentation JavaScript, méthodes trim() et padStart(), fonction setInterval(), attribut maxLength et autres notions utilisées).
+- Documents du projet : sujet, dossier technique, maquettes et fichiers de données, notamment horaires.json.
+- Réponses du client aux questions posées le 09/12/2026.
+
 ### Déclaration d'usage d'outils d'IA
+
+J'ai utilisé Claude (Anthropic) pendant tout le projet, comme tuteur :
+
+- relecture de mes questions au client
+- explications des notions JavaScript sous forme d'indices quand je bloquais
+- aide pour comprendre le fonctionnement des modules et corriger les erreurs
+- vérification de mon code et des comportements attendus
+- préparation de lignes de test pour vérifier les fonctionnalités dans la Console du navigateur
+- mise en forme du récapitulatif de mes questions au client à partir de mes propres textes
+
+En dehors de ces cas, le code des modules JavaScript, le HTML, le CSS, les textes du README et les questions posées au client ont été écrits par moi.
+
+Je suis resté responsable du code et des choix réalisés dans le projet. Je suis capable d'expliquer le fonctionnement de ce que je rends.
 
 ### Checklist de recette
 
@@ -113,35 +123,15 @@ Sur la planche 1, le message de confirmation est indiqué entre crochets. Pouvez
 
 ### Questions posées au client et réponses obtenues
 
-Questions posées le 09/11/2026 :
-
-R2 : La signature de la direction figure sur l'organigramme, mais celui-ci n'est fourni nulle part. J'aurais donc besoin de connaître le nom et la fonction de cette personne. Pouvez-vous me les communiquer ? 
-- Direction du Muséum 
-
-R3 : Concernant le tarif Famille, la « règle habituelle » n'est écrite nulle part. Pouvez-vous me préciser ce que vous considérez comme une famille ?
-Combien d'adultes et d'enfants sont inclus dans ce tarif ? 
-- 2 adultes et 3 jeunes
-
-Jusqu'à quel âge un enfant peut-il bénéficier de ce tarif ? 
-- 12 à 17 ans
-
-Quel prix souhaitez-vous afficher ? 
-- 20 € 
-
-R5 : Je n'ai pas eu connaissance du message que vous avez communiqué oralement lors du lancement du projet. Quel texte souhaitez-vous afficher dans le bandeau d'information ? 
-- Nocturne gratuite chaque jeudi premier du mois, jusqu'à 21h
-
-R6 : Pour le plan d'accès, j'ai bien le fichier plan-acces.webp. Est-ce que ce fichier suffit ou souhaitez-vous autre chose, comme une carte interactive ?
-- Le plan plan-acces.webp suffit
-
-R7 : Pour les réseaux sociaux, quand vous dites « mettez les liens là où nous ne sommes pas encore », qu'est-ce que vous voulez dire exactement ? Est-ce un endroit sur le site qui n'a pas encore été créé ou des réseaux sociaux sur lesquels le Muséum n'a pas encore de compte ? Quelle adresse souhaitez-vous que je mette dans le lien ?
-- Le Muséum n'a pas encore de compte : réseaux sociaux affichés en texte, sans lien
-
-R8 : Quelle année souhaitez-vous retenir pour la mise en ligne ?
-- 2026
-
-Lien « Agenda » dans la navigation : La page Agenda sera ajoutée plus tard au site. En attendant, que souhaitez-vous faire du lien « Agenda » ?
-- Affiché en texte, mais sans lien
+| Date | Question | Réponse |
+|---|---|---|
+| 09/11/26 | **R2 : Signature de la direction**<br>La signature de la direction figure sur l'organigramme, mais celui-ci n'est fourni nulle part. J'aurais donc besoin de connaître le nom et la fonction de cette personne. Pouvez-vous me les communiquer ? | **Réponse :** « Direction du Muséum » |
+| 09/11/26 | **R3 : Tarif famille**<br>Concernant le tarif Famille, la « règle habituelle » n'est écrite nulle part. Pouvez-vous me préciser ce que vous considérez comme une famille ?<br>Combien d'adultes et d'enfants sont inclus dans ce tarif ?<br>Jusqu'à quel âge un enfant peut-il bénéficier de ce tarif ?<br>Quel prix souhaitez-vous afficher ? | **Réponse :**<br>- « 2 adultes et 3 jeunes »<br>- « 12 à 17 ans »<br>- « 20 € » |
+| 09/11/26 | **R5 : Bandeau d'information**<br>Je n'ai pas eu connaissance du message que vous avez communiqué oralement lors du lancement du projet. Quel texte souhaitez-vous afficher dans le bandeau d'information ? | **Réponse :** « Nocturne gratuite chaque jeudi premier du mois, jusqu'à 21h » |
+| 09/11/26 | **R6 : Plan d'accès**<br>Pour le plan d'accès, j'ai bien le fichier plan-acces.webp. Est-ce que ce fichier suffit ou souhaitez-vous autre chose, comme une carte interactive ? | **Réponse :** « Le plan plan-acces.webp suffit » |
+| 09/11/26 | **R7 : Réseaux sociaux**<br>Pour les réseaux sociaux, quand vous dites « mettez les liens là où nous ne sommes pas encore », qu'est-ce que vous voulez dire exactement ? Est-ce un endroit sur le site qui n'a pas encore été créé ou des réseaux sociaux sur lesquels le Muséum n'a pas encore de compte ? Quelle adresse souhaitez-vous que je mette dans le lien ? | **Réponse :** « Le Muséum n'a pas encore de compte : réseaux sociaux affichés en texte, sans lien » |
+| 09/11/26 | **R8 : Année de mise en ligne**<br>Quelle année souhaitez-vous retenir pour la mise en ligne ? | **Réponse :** « 2026 » |
+| 09/11/26 | **Lien « Agenda » dans la navigation**<br>La page Agenda sera ajoutée plus tard au site. En attendant, que souhaitez-vous faire du lien « Agenda » ? | **Réponse :** « Affiché en texte, mais sans lien » |
 
 ### Difficultés rencontrées et solutions trouvées
 

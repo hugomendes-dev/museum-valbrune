@@ -1,34 +1,19 @@
-import { estRempli, estEmailValide } from "./validation.js";
+import {
+  estRempli,
+  estEmailValide,
+  afficherErreur,
+  effacerErreur,
+  MESSAGE_EMAIL_INVALIDE,
+  MESSAGE_SUCCES
+} from "./validation.js";
 
 const MESSAGE_OBLIGATOIRE = "Ce champ est obligatoire.";
-
-const MESSAGE_EMAIL_INVALIDE =
-  "Saisissez une adresse e-mail valide, par exemple nom@domaine.fr";
 
 const MESSAGE_CONSENTEMENT =
   "Merci d'accepter l'utilisation de vos données pour envoyer le formulaire.";
 
-const MESSAGE_SUCCES =
-  "Merci, votre message a bien été préparé. Ce site d'exercice ne l'envoie à personne.";
-
 const MESSAGE_LIMITE_PROCHE =
   "Attention, vous approchez de la limite autorisée.";
-
-function afficherErreur(champ, message) {
-  const zoneErreur = document.querySelector("#" + champ.id + "-erreur");
-
-  zoneErreur.textContent = message;
-  champ.setAttribute("aria-invalid", "true");
-  champ.setAttribute("aria-describedby", champ.id + "-erreur");
-}
-
-function effacerErreur(champ) {
-  const zoneErreur = document.querySelector("#" + champ.id + "-erreur");
-
-  zoneErreur.textContent = "";
-  champ.removeAttribute("aria-invalid");
-  champ.removeAttribute("aria-describedby");
-}
 
 function verifierChamp(champ, estValide, message) {
   if (!estValide) {

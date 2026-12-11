@@ -190,11 +190,17 @@
 
                 <p>Une fois par mois, le programme et une curiosité tirée des réserves.</p>
 
-                <form>
+                <form id="form-lettre" novalidate>
                   <label class="form-label" for="adresse-email">Votre adresse e-mail</label>
-                  <input class="form-control" type="email" id="adresse-email">
+                  <input class="form-control" type="email" id="adresse-email" required>
 
-                  <button type="submit" class="btn btn-primary w-100 mt-2">Je m'inscris</button>
+                  <div id="adresse-email-erreur" class="text-danger"></div>
+
+                  <p id="message-succes-lettre" role="status"></p>
+
+                  <button type="submit" class="btn btn-primary w-100 mt-2">
+                    Je m'inscris
+                  </button>
                 </form>
 
                 <p class="small fst-italic">Désinscription en un clic. Voir nos <a href="mentions-legales.html">mentions

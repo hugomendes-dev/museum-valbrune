@@ -11,6 +11,9 @@ const MESSAGE_CONSENTEMENT =
 const MESSAGE_SUCCES =
   "Merci, votre message a bien été préparé. Ce site d'exercice ne l'envoie à personne.";
 
+const MESSAGE_LIMITE_PROCHE =
+  "Attention, vous approchez de la limite autorisée.";
+
 function afficherErreur(champ, message) {
   const zoneErreur = document.querySelector("#" + champ.id + "-erreur");
 
@@ -35,6 +38,31 @@ function verifierChamp(champ, estValide, message) {
 
   effacerErreur(champ);
   return true;
+}
+
+function mettreAJourCompteur() {
+  const message = document.querySelector("#message");
+  const compteur = document.querySelector("#compteur-message");
+  const annonce = document.querySelector("#annonce-compteur");
+
+  if (!message || !compteur || !annonce) {
+    return;
+  }
+
+  const limite = message.maxLength;
+  const caracteresSaisis = message.value.length;
+  const caracteresRestants = limite - caracteresSaisis;
+
+  compteur.textContent =
+    caracteresSaisis + " / " + limite + " caractères";
+
+  if (caracteresRestants < 50) {
+    compteur.classList.add("mv-compteur-proche");
+    annonce.textContent = MESSAGE_LIMITE_PROCHE;
+  } else {
+    compteur.classList.remove("mv-compteur-proche");
+    annonce.textContent = "";
+  }
 }
 
 export function initFormulaire() {
@@ -84,7 +112,11 @@ export function initFormulaire() {
     }
 
     if (
-      !verifierChamp(consentement, consentement.checked, MESSAGE_CONSENTEMENT) &&
+      !verifierChamp(
+        consentement,
+        consentement.checked,
+        MESSAGE_CONSENTEMENT
+      ) &&
       champEnErreur === null
     ) {
       champEnErreur = consentement;
@@ -96,8 +128,21 @@ export function initFormulaire() {
     }
 
     formulaire.reset();
+    mettreAJourCompteur();
 
     messageSucces.textContent = MESSAGE_SUCCES;
     messageSucces.classList.add("mv-message-succes");
   });
+}
+
+export function initCompteur() {
+  const message = document.querySelector("#message");
+
+  if (!message) {
+    return;
+  }
+
+  message.addEventListener("input", mettreAJourCompteur);
+
+  mettreAJourCompteur();
 }

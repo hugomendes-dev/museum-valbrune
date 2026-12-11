@@ -103,8 +103,15 @@
 
               <div class="col-12">
                 <label for="message" class="form-label">Message *</label>
-                <textarea id="message" class="form-control" rows="5" required></textarea>
-                <div id="message-erreur" class="text-danger"></div>
+
+                <textarea id="message" class="form-control" rows="5" maxlength="800" required></textarea>
+
+                <div class="d-flex justify-content-between">
+                  <div id="message-erreur" class="text-danger"></div>
+                  <p id="compteur-message" class="text-end mb-0 small">0 / 800 caractères</p>
+                </div>
+
+                <div id="annonce-compteur" class="visually-hidden" role="status"></div>
               </div>
 
               <div class="col-12">

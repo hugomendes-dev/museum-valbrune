@@ -28,7 +28,8 @@
           <ul class="navbar-nav ms-auto">
             <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
             <li class="nav-item"><a class="nav-link" href="le-museum.html">Le Muséum</a></li>
-            <li class="nav-item"><a class="nav-link active" href="expositions.html" aria-current="page">Expositions</a></li>
+            <li class="nav-item"><a class="nav-link active" href="expositions.html" aria-current="page">Expositions</a>
+            </li>
             <!-- Le client a demandé de ne pas mettre de lien vers Agenda pour le moment, en attendant la page Agenda du palier 3. -->
             <li class="nav-item"><span class="nav-link">Agenda</span></li>
             <li class="nav-item"><a class="nav-link" href="infos-pratiques.html">Infos pratiques</a></li>
@@ -61,6 +62,18 @@
     <section class="pb-5">
       <div class="container">
         <h2>Liste des expositions</h2>
+
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4">
+          <div class="d-flex gap-2" role="group" aria-label="Filtrer les expositions">
+            <button type="button" class="btn btn-outline-dark" data-filtre="toutes" aria-pressed="true">Toutes</button>
+            <button type="button" class="btn btn-outline-dark" data-filtre="permanente"
+              aria-pressed="false">Permanentes</button>
+            <button type="button" class="btn btn-outline-dark" data-filtre="temporaire"
+              aria-pressed="false">Temporaires</button>
+          </div>
+
+          <p id="nombre-expositions" role="status" class="mb-0"></p>
+        </div>
 
         <p id="statut-expositions" role="status">
           Chargement des expositions…

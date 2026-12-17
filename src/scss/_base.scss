@@ -75,6 +75,7 @@ h3,
 
 /* Respecte les tailles de h1 prévues par la charte : 36px sur mobile et 48px sur ordinateur, avec 768px comme limite entre les deux maquettes. */
 @media (min-width: 768px) {
+
   h1,
   .h1 {
     font-size: 3rem;

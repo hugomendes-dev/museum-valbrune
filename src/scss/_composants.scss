@@ -49,6 +49,12 @@
   --bs-btn-active-border-color: #30562A;
 }
 
+/* On utilise aria-pressed pour que le style suive automatiquement le bouton sélectionné. */
+.btn-outline-dark[aria-pressed="true"] {
+  background-color: $mv-encre;
+  color: #FFFFFF;
+}
+
 /* ==========================================================================
    4. Navigation
    ========================================================================== */

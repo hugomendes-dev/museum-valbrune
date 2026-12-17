@@ -98,6 +98,33 @@
       </div>
     </section>
 
+    <dialog id="fiche-exposition" aria-labelledby="fiche-exposition-titre">
+      <div class="container p-4">
+        <div class="d-flex justify-content-between align-items-center gap-3 mb-4">
+          <h2 id="fiche-exposition-titre"></h2>
+
+          <button type="button" id="fiche-exposition-fermer" class="btn btn-outline-dark">
+            Fermer la fiche
+          </button>
+        </div>
+
+        <p id="fiche-exposition-dates-lieu" class="text-uppercase small"></p>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <img id="fiche-exposition-image" class="img-fluid" alt="">
+          </div>
+
+          <div class="col-md-6">
+            <p id="fiche-exposition-description"></p>
+
+            <ul id="fiche-exposition-details">
+            </ul>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
   </main>
 
   <footer class="mv-fond-encre py-5">

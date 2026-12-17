@@ -12075,4 +12075,22 @@ html {
   padding-left: 0;
 }
 
+/* ==========================================================================
+   3. Expositions
+   ========================================================================== */
+/* On remplace la largeur maximale par défaut du navigateur pour adapter la fiche à la largeur de l'écran. */
+#fiche-exposition {
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  border: 1px solid #1E2B33;
+  border-radius: 8px;
+}
+
+@media (min-width: 768px) {
+  #fiche-exposition {
+    max-width: 900px;
+  }
+}
+
 /*# sourceMappingURL=main.css.map */

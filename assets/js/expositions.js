@@ -1,22 +1,9 @@
 import { chargerJSON } from "./donnees.js";
 import { filtrerExpositions } from "./filtre.js";
+import { ouvrirFiche } from "./fiche.js";
+import { texteDatesLieu } from "./dates.js";
 
 const MESSAGE_ERREUR = "Les expositions n'ont pas pu être chargées. Réessayez plus tard.";
-
-const MOIS = [
-  "janvier",
-  "février",
-  "mars",
-  "avril",
-  "mai",
-  "juin",
-  "juillet",
-  "août",
-  "septembre",
-  "octobre",
-  "novembre",
-  "décembre"
-];
 
 function texteType(type) {
   if (type === "permanente") {
@@ -24,35 +11,6 @@ function texteType(type) {
   }
 
   return "Temporaire";
-}
-
-function formaterDate(dateIso) {
-  // On découpe le texte pour éviter les problèmes de fuseau horaire avec new Date().
-  const parties = dateIso.split("-");
-
-  const annee = parties[0];
-  const moisNumero = Number(parties[1]);
-  const jour = Number(parties[2]);
-
-  let jourTexte = jour;
-
-  // On affiche 1er au lieu de 1 pour le premier jour du mois.
-  if (jour === 1) {
-    jourTexte = "1er";
-  }
-
-  // On retire 1 car les tableaux commencent à l'indice 0.
-  return jourTexte + " " + MOIS[moisNumero - 1] + " " + annee;
-}
-
-function texteDatesLieu(exposition) {
-  if (exposition.debut === null) {
-    return exposition.lieu;
-  }
-
-  return "Du " + formaterDate(exposition.debut)
-    + " au " + formaterDate(exposition.fin)
-    + " · " + exposition.lieu;
 }
 
 function trierExpositions(expositions) {
@@ -119,10 +77,20 @@ function creerCarte(exposition) {
   resume.className = "card-text";
   resume.textContent = exposition.resume;
 
+  const bouton = document.createElement("button");
+  bouton.type = "button";
+  bouton.className = "btn btn-outline-dark";
+  bouton.textContent = "En savoir plus";
+
+  bouton.addEventListener("click", function () {
+    ouvrirFiche(exposition);
+  });
+
   corps.appendChild(badge);
   corps.appendChild(titre);
   corps.appendChild(datesLieu);
   corps.appendChild(resume);
+  corps.appendChild(bouton);
 
   article.appendChild(image);
   article.appendChild(corps);

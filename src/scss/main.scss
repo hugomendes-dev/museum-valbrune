@@ -1,0 +1,10 @@
+// 1. Vos variables, AVANT Bootstrap
+@import "variables";
+
+// 2. Bootstrap
+@import "bootstrap/scss/bootstrap";
+
+// 3. Vos styles
+@import "base";
+@import "composants";
+@import "pages";

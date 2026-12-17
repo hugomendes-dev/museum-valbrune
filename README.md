@@ -32,6 +32,10 @@ Projet de formation réalisé en plusieurs étapes : intégration du site vitrin
 
 ### Choix technique : Sass ou Tailwind
 
+J'ai choisi la voie A : Bootstrap + Sass.
+J'ai déjà utilisé Bootstrap pendant le Projet 1, donc je préfère continuer avec cet outil que je connais déjà. Je souhaite découvrir Sass pour mieux organiser mon CSS et éviter d'avoir un fichier trop difficile à gérer.
+Contrairement au Projet 1, Bootstrap sera désormais installé directement dans mon projet avec npm, puis intégré à Sass. Cela me permettra de compiler Bootstrap et mes propres styles dans un seul fichier CSS.
+
 ### Versions utilisées
 
 ### Scripts npm

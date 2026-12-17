@@ -1,0 +1,19 @@
+/* ==========================================================================
+   1. Accueil
+   ========================================================================== */
+
+/* Garde un fond sombre si l'image du bandeau ne se charge pas, pour que le texte blanc reste lisible. */
+.mv-hero {
+  min-height: 440px;
+  background-color: $mv-encre;
+}
+
+/* ==========================================================================
+   2. Infos pratiques
+   ========================================================================== */
+
+/* Permet d'aligner le premier lien du sommaire avec le début du contenu, comme sur la maquette. */
+.mv-sommaire .nav-link {
+  text-decoration: underline;
+  padding-left: 0;
+}

@@ -1,0 +1,17 @@
+// Ces variables doivent être chargées avant Bootstrap pour personnaliser ses valeurs par défaut.
+
+// Couleurs de la charte
+$mv-encre: #1E2B33;
+$mv-ocre: #C9842B;
+$mv-craie: #F5F1E8;
+$mv-lichen: #3D6B35;
+$mv-lichen-fonce: #30562A;
+$mv-ardoise: #4A5763;
+
+// Surcharges des variables Bootstrap
+$primary: $mv-lichen;
+$body-color: $mv-encre;
+$font-family-base: "Atkinson Hyperlegible", system-ui, sans-serif;
+$font-size-base: 1.0625rem;
+$line-height-base: 1.6;
+$border-radius: 0.5rem;

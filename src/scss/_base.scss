@@ -1,1 +1,97 @@
+/* ==========================================================================
+   1. Polices auto-hébergées
+   ========================================================================== */
 
+@font-face {
+    font-family: "Fraunces";
+    src: url("../fonts/fraunces-latin-600-normal.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Fraunces";
+    src: url("../fonts/fraunces-latin-700-normal.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Atkinson Hyperlegible";
+    src: url("../fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Atkinson Hyperlegible";
+    src: url("../fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Atkinson Hyperlegible";
+    src: url("../fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ==========================================================================
+   2. Titres et textes
+   ========================================================================== */
+
+h1,
+h2,
+h3,
+.h1,
+.h2,
+.h3 {
+    font-family: "Fraunces", Georgia, serif;
+}
+
+h1,
+.h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+}
+
+h2,
+.h2 {
+    font-size: 2.125rem;
+    font-weight: 700;
+}
+
+h3,
+.h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+/* Respecte les tailles de h1 prévues par la charte : 36px sur mobile et 48px sur ordinateur, avec 768px comme limite entre les deux maquettes. */
+@media (min-width: 768px) {
+
+    h1,
+    .h1 {
+        font-size: 3rem;
+    }
+}
+
+.small {
+    font-size: 0.875rem;
+    color: $mv-ardoise;
+}
+
+/* ==========================================================================
+   3. Réglages généraux
+   ========================================================================== */
+
+/* Évite que le header fixe cache le titre quand on clique sur un lien d'ancre. */
+html {
+    scroll-padding-top: 6.25rem;
+}

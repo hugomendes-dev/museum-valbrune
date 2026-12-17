@@ -58,146 +58,15 @@
       </div>
     </section>
 
-    <div class="container py-4">
-      <nav aria-label="Sommaire de la page">
-        <a href="#permanentes" class="btn btn-primary btn-sm me-2">Permanentes</a>
-        <a href="#temporaires" class="btn btn-outline-dark btn-sm">Temporaires</a>
-      </nav>
-    </div>
-
-    <section id="permanentes" class="pb-5">
+    <section class="pb-5">
       <div class="container">
-        <h2>Expositions permanentes</h2>
+        <h2>Liste des expositions</h2>
 
-        <article class="card mb-4">
-          <div class="row g-0">
-            <div class="col-md-4">
-              <!-- L'image est visible dès l'ouverture de la page, il n'est donc pas nécessaire de retarder son chargement. -->
-              <img src="assets/img/expo-geants-jurassique.webp" alt="" width="800" height="600"
-                class="img-fluid rounded-start">
-            </div>
+        <p id="statut-expositions" role="status">
+          Chargement des expositions…
+        </p>
 
-            <div class="col-md-8">
-              <div class="card-body">
-                <span class="badge rounded-pill mv-badge">Permanente</span>
-
-                <h3 class="card-title">Les Géants du Jurassique</h3>
-
-                <p class="text-uppercase small">Grande galerie</p>
-
-                <p class="card-text">Sous la verrière de 1903, squelettes et moulages retracent
-                  l'histoire des grands reptiles, des premiers pas aux dernières extinctions. Une
-                  table tactile permet de manipuler des reproductions de fossiles.</p>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="card mb-4">
-          <div class="row g-0">
-            <div class="col-md-4">
-              <img src="assets/img/expo-forets-ici.webp" alt="" width="800" height="600" loading="lazy"
-                class="img-fluid rounded-start">
-            </div>
-
-            <div class="col-md-8">
-              <div class="card-body">
-                <span class="badge rounded-pill mv-badge">Permanente</span>
-
-                <h3 class="card-title">Forêts d'ici</h3>
-
-                <p class="text-uppercase small">Salle 2</p>
-
-                <p class="card-text">Chênes, champignons, chouettes et coléoptères : une plongée dans
-                  les forêts de la région, au fil des saisons. Ambiance sonore enregistrée sur place.
-                </p>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <article class="card mb-4">
-          <div class="row g-0">
-            <div class="col-md-4">
-              <img src="assets/img/expo-cabinet-curiosites.webp" alt="" width="800" height="600" loading="lazy"
-                class="img-fluid rounded-start">
-            </div>
-
-            <div class="col-md-8">
-              <div class="card-body">
-                <span class="badge rounded-pill mv-badge">Permanente</span>
-
-                <h3 class="card-title">Le Cabinet des curiosités</h3>
-
-                <p class="text-uppercase small">Salle 3</p>
-
-                <p class="card-text">Reconstitution d'un cabinet du XVIIIe siècle : coquillages rares,
-                  animaux naturalisés et objets étranges, avec leurs vraies et leurs fausses
-                  histoires.
-                </p>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="temporaires" class="pb-5">
-      <div class="container">
-        <h2>Expositions temporaires</h2>
-
-        <div class="row g-4">
-
-          <div class="col-md-6">
-            <article class="card h-100">
-              <img src="assets/img/expo-lumieres-sous-sol.webp" alt="" class="card-img-top img-fluid" width="800"
-                height="600" loading="lazy">
-              <!-- Le bouton pour en savoir plus sur les expositions temporaires est prévu pour le palier 3, d'après la maquette. -->
-              <div class="card-body">
-                <span class="badge rounded-pill mv-badge">Temporaire</span>
-
-                <h3 class="card-title">Lumières du sous-sol</h3>
-
-                <p class="text-uppercase small">Du 14 octobre 2026 au 28 février 2027</p>
-
-                <p class="card-text">
-                  Salle des minéraux · Deux cents minéraux fluorescents révèlent leurs
-                  couleurs cachées sous lumière ultraviolette. Un parcours dans le noir,
-                  accessible dès 6 ans.
-                </p>
-
-                <p class="card-text">
-                  Durée de visite : 40 minutes environ. Visite guidée le samedi à 15 h.
-                  Déconseillé aux personnes photosensibles.
-                </p>
-              </div>
-            </article>
-          </div>
-
-          <div class="col-md-6">
-            <article class="card h-100">
-              <img src="assets/img/expo-plumes-riviere.webp" alt="" width="800" height="600"
-                class="card-img-top img-fluid" loading="lazy">
-
-              <div class="card-body">
-                <span class="badge rounded-pill mv-badge">Temporaire</span>
-
-                <h3 class="card-title">Plumes de rivière</h3>
-
-                <p class="text-uppercase small">Du 2 décembre 2026 au 30 mai 2027</p>
-
-                <p class="card-text">
-                  Galerie haute · Une exposition à écouter autant qu'à regarder : chants, cris
-                  et battements d'ailes des oiseaux de nos rivières, enregistrés au fil d'une
-                  année.
-                </p>
-
-                <p class="card-text">
-                  Casques audio fournis. Livret-jeu pour les 7-12 ans.
-                </p>
-              </div>
-            </article>
-          </div>
+        <div id="liste-expositions" class="row g-4">
         </div>
       </div>
     </section>
@@ -262,7 +131,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
-  </script>
+    </script>
   <script type="module" src="assets/js/main.js"></script>
 </body>
 

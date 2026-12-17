@@ -38,7 +38,27 @@ Contrairement au Projet 1, Bootstrap sera désormais installé directement dans 
 
 ### Versions utilisées
 
+Versions vérifiées le 17/12/2026.
+| Outil | Version | Justification |
+|---|---|---|
+| Node.js | 26.15.0 | J'utilise la version 26.15.0, qui est une version LTS (Long Term Support). Elle bénéficie d'un suivi à long terme et de mises à jour de sécurité. |
+| npm | 11.21.3 | Je conserve la version fournie avec Node.js 26.15.0. Même si npm 12 est disponible, je préfère garder l'environnement fourni plutôt que de mettre à jour npm séparément sans nécessité pour le projet. |
+| Bootstrap | 5.3.9 | Le dossier technique demande d'utiliser la branche 5.3 de Bootstrap, sans version alpha ou bêta. La version 5.3.9 respecte cette consigne. |
+| Sass | 1.109.0 | Je conserve cette version car Sass 2.1.0 provoque une erreur de compilation avec Bootstrap 5.3.9. La version 1.109.0 permet donc de compiler correctement Bootstrap sans rencontrer ce problème. Le dossier technique indique que ses exemples ont été vérifiés avec Sass 1.108. |
+
+Sources :
+- Node.js : https://nodejs.org/
+- npm : https://www.npmjs.com/package/npm
+- Bootstrap : https://www.npmjs.com/package/bootstrap
+- Sass : https://www.npmjs.com/package/sass
+- Dossier technique Projet 2 : page 2 (versions) et page 7 (voie A).
+
 ### Scripts npm
+
+| Script | Fonction |
+|---|---|
+| npm run build:css | Compile les fichiers Sass en CSS une seule fois et génère assets/css/main.css. |
+| npm run watch:css | Surveille les fichiers Sass et recompile automatiquement le CSS à chaque modification.
 
 ### Lancer le projet
 

@@ -11964,6 +11964,11 @@ html {
   scroll-padding-top: 6.25rem;
 }
 
+/*
+  Ces variables CSS règlent la taille et l'interligne du texte courant.
+  Elles restent ici, après l'import de Bootstrap, pour ne pas modifier
+  les tailles calculées par Bootstrap pour les boutons et les formulaires.
+*/
 :root {
   --bs-body-font-size: 1.0625rem;
   --bs-body-line-height: 1.6;

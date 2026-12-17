@@ -17,8 +17,15 @@ export function ouvrirFiche(exposition) {
   titreFiche.textContent = exposition.titre;
   datesLieuFiche.textContent = texteDatesLieu(exposition);
 
-  imageFiche.src = "assets/img/" + exposition.image.fichier;
-  imageFiche.alt = exposition.image.alt;
+  // On vide le conteneur avant de créer la nouvelle image.
+  imageFiche.textContent = "";
+
+  const image = document.createElement("img");
+  image.className = "img-fluid";
+  image.src = "assets/img/" + exposition.image.fichier;
+  image.alt = exposition.image.alt;
+
+  imageFiche.appendChild(image);
 
   descriptionFiche.textContent = exposition.description;
 

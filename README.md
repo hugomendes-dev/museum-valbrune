@@ -15,7 +15,7 @@ Projet de formation réalisé en plusieurs étapes : intégration du site vitrin
 ### Palier atteint
 
 - [X] Palier 1 : Socle
-- [ ] Palier 2 : Standard
+- [X] Palier 2 : Standard
 - [ ] Palier 3 : Avancé
 
 ### Dépôt GitHub
@@ -32,13 +32,16 @@ Projet de formation réalisé en plusieurs étapes : intégration du site vitrin
 
 ### Choix technique : Sass ou Tailwind
 
-J'ai choisi la voie A : Bootstrap + Sass.
-J'ai déjà utilisé Bootstrap pendant le Projet 1, donc je préfère continuer avec cet outil que je connais déjà. Je souhaite découvrir Sass pour mieux organiser mon CSS et éviter d'avoir un fichier trop difficile à gérer.
-Contrairement au Projet 1, Bootstrap sera désormais installé directement dans mon projet avec npm, puis intégré à Sass. Cela me permettra de compiler Bootstrap et mes propres styles dans un seul fichier CSS.
+- J'ai choisi la voie A : Bootstrap + Sass.
+
+- J'ai déjà utilisé Bootstrap pendant le Projet 1, donc je préfère continuer avec cet outil que je connais déjà. Je souhaite découvrir Sass pour mieux organiser mon CSS et éviter d'avoir un fichier trop difficile à gérer.
+
+- Contrairement au Projet 1, Bootstrap sera désormais installé directement dans mon projet avec npm, puis intégré à Sass. Cela me permettra de compiler Bootstrap et mes propres styles dans un seul fichier CSS.
 
 ### Versions utilisées
 
 Versions vérifiées le 17/12/2026.
+
 | Outil | Version | Justification |
 |---|---|---|
 | Node.js | 26.15.0 | J'utilise la version 26.15.0, qui est une version LTS (Long Term Support). Elle bénéficie d'un suivi à long terme et de mises à jour de sécurité. |
@@ -46,7 +49,16 @@ Versions vérifiées le 17/12/2026.
 | Bootstrap | 5.3.9 | Le dossier technique demande d'utiliser la branche 5.3 de Bootstrap, sans version alpha ou bêta. La version 5.3.9 respecte cette consigne. |
 | Sass | 1.109.0 | Je conserve cette version car Sass 2.1.0 provoque une erreur de compilation avec Bootstrap 5.3.9. La version 1.109.0 permet donc de compiler correctement Bootstrap sans rencontrer ce problème. Le dossier technique indique que ses exemples ont été vérifiés avec Sass 1.108. |
 
+Résultat de la commande npm list --depth=0 :
+
+```text
+museum-valbrune@1.0.0
+├── bootstrap@5.3.9
+└── sass@1.109.0
+```
+
 Sources :
+
 - Node.js : https://nodejs.org/
 - npm : https://www.npmjs.com/package/npm
 - Bootstrap : https://www.npmjs.com/package/bootstrap
@@ -78,6 +90,8 @@ Sources :
 
 **Remarque :** Le client a demandé d'utiliser le même message de confirmation que pour le formulaire de contact. J'ai remarqué que ce message parle de « message préparé », ce qui ne correspond pas exactement à une inscription à la lettre d'information. J'ai néanmoins conservé le texte demandé par le client.
 
+**Remarque :** Le client a seulement précisé l'ordre des expositions temporaires dans sa réponse R12. Il n'a pas indiqué où placer les expositions permanentes. J'ai donc choisi d'afficher les temporaires en premier, en commençant par celle qui se termine le plus tôt, puis les permanentes. Je trouve cela plus utile pour les visiteurs, car les expositions temporaires peuvent bientôt disparaître.
+
 ### Difficultés rencontrées et solutions trouvées
 
 - Le compteur de caractères ne revenait pas à zéro après l'envoi du formulaire, même si les champs étaient réinitialisés. Solution : rappeler la fonction de mise à jour du compteur juste après formulaire.reset(), car la réinitialisation ne déclenche pas l'événement input.
@@ -107,11 +121,36 @@ J'ai utilisé Claude (Anthropic) pendant tout le projet, comme tuteur :
 - préparation de lignes de test pour vérifier les fonctionnalités dans la Console du navigateur
 - mise en forme du récapitulatif de mes questions au client à partir de mes propres textes
 
+Pour les fonctionnalités F7 à F10, j'ai beaucoup utilisé l'IA pour avancer dans le projet.
+
+Certaines notions avaient été vues très rapidement en cours et j'avais des difficultés à les comprendre et à les appliquer seul. Même avec des indices et des explications, je me retrouvais parfois bloqué.
+
+Dans ces situations, l'IA m'a fourni directement des réponses et des portions de code que j'ai intégrées dans mon projet. Cela concerne notamment le chargement des données JSON avec fetch, la migration du CSS en Sass, le tri des expositions, les filtres, la création des cartes en JavaScript et la fenêtre modale avec dialog.
+
+J'ai également utilisé l'IA pour corriger des erreurs, comprendre certains problèmes et vérifier le fonctionnement de mes fichiers.
+
+Je reste conscient que certaines parties du code ont été fournies directement par l'IA et que je ne maîtrise pas encore parfaitement toutes les notions utilisées. Je devrai donc reprendre ces fonctionnalités pour mieux les comprendre et être capable de les expliquer et de les modifier seul.
+
+L'IA a donc participé directement à la production d'une partie du code de F7 à F10, et pas uniquement à mon apprentissage.
+
 En dehors de ces cas, le code des modules JavaScript, le HTML, le CSS, les textes du README et les questions posées au client ont été écrits par moi.
 
-Je suis resté responsable du code et des choix réalisés dans le projet. Je suis capable d'expliquer le fonctionnement de ce que je rends.
-
 ### Checklist de recette
+
+| # | Point de contrôle | OK ? | Commentaire |
+|---|---|---|---|
+| 1 | F1 à F6 : tous les critères d'acceptation vérifiés. | X | Vérifiés avant le tag p2-semaine-1, puis revérifiés le 17/12/2026 après la migration Sass (bandeau, formulaire, lettre d'information, indicateur d'ouverture). |
+| 2 | F2 : les neuf cas du tableau de test donnent le texte attendu. | X | Les 9 cas du tableau et le cas de la nocturne donnent le texte attendu. |
+| 3 | Aucune erreur dans la console, sur chaque page. | X | 0 erreur sur les 6 pages, à 375, 768 et 1280 px. |
+| 4 | Tout fonctionne au clavier ; focus visible et jamais perdu. | X | Filtre (Entrée et Espace), fiche (Échap et bouton « Fermer la fiche »), formulaires et bandeau testés au clavier. Le focus revient sur le bouton « En savoir plus » à la fermeture de la fiche. |
+| 5 | Messages et statuts annoncés (régions de statut, aria-invalid, aria-pressed, aria-expanded). | X | role="status" sur l'indicateur d'ouverture, les messages de succès, le compteur de caractères, le chargement et le nombre d'expositions. aria-invalid sur les champs en erreur, aria-pressed sur les boutons du filtre, aria-expanded sur le menu (Bootstrap). |
+| 6 | Remarques du client R10 à R15 traitées, questions notées dans le README. | X | R10, R11 et R12 : questions et réponses notées ci-dessus. R13 : concerne l'agenda du palier 3, non réalisé. R14 : le message de remerciement est identique à la maquette. R15 : versions vérifiées le 17/12/2026, voir « Versions utilisées ». |
+| 7 | Palier 2 : CSS compilé (voie A ou B), scripts npm build:css et watch:css fonctionnels. | X | Voie A : Bootstrap 5.3.9 compilé avec Sass 1.109.0. Les deux scripts fonctionnent. Plus de lien CDN pour le CSS. |
+| 8 | Palier 2 : rendu toujours conforme aux maquettes à 375, 768 et 1280 px. | X | Rendu comparé avant et après la migration Sass sur les 6 pages : identique au projet 1. |
+| 9 | F8 à F10 : chargement, erreur, filtre et fiche conformes aux wireframes des états. | X | Message de chargement, message d'erreur testé avec un fichier introuvable (« 0 expositions »), filtre avec compteur, fiche en dialog pleine largeur sur mobile. |
+| 10 | Validateur W3C : 0 erreur. | X | 0 erreur et 0 avertissement sur les 6 pages (17/12/2026). |
+| 11 | README : voie, versions, scripts, lancement, questions, déclaration IA. | X | Toutes les sections sont présentes. |
+| 12 | Tags p2-semaine-1 et p2-semaine-2 présents sur GitHub (git ls-remote --tags origin). |  | p2-semaine-1 présent depuis le 11/12/2026. p2-semaine-2 à poser le 18/12/2026. |
 
 ---
 

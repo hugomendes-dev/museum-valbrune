@@ -80,22 +80,13 @@ Sources :
 
 ### Questions posées au client et réponses obtenues
 
-### Checklist de recette
-
-| # | Point de contrôle | OK ? | Commentaire |
-|---|---|---|---|
-| 1 | F1 à F6 : tous les critères d'acceptation vérifiés. | X | Les fonctionnalités du palier 1 ont été vérifiées. |
-| 2 | F2 : les neuf cas du tableau de test donnent le texte attendu. | X | Les 9 cas et la nocturne affichent le résultat attendu. |
-| 3 | Aucune erreur dans la console, sur chaque page. | X | Aucune erreur dans la console sur les 6 pages. |
-| 4 | Tout fonctionne au clavier ; focus visible et jamais perdu. | X | Filtres, fiche et formulaires utilisables au clavier. Le focus revient au bouton d'origine après fermeture de la fiche. |
-| 5 | Messages et statuts annoncés (régions de statut, aria-invalid, aria-pressed, aria-expanded). | X | role="status", aria-invalid, aria-pressed et aria-expanded utilisés. |
-| 6 | Remarques du client R10 à R15 traitées, questions notées dans le README. | X | R10 à R12 : questions posées. R13 : palier 3 non réalisé. R14 : message identique demandé. R15 : versions du jour. |
-| 7 | Palier 2 : CSS compilé (voie A ou B), scripts npm build:css et watch:css fonctionnels. | X | Voie A choisie : Bootstrap et Sass. Les deux scripts npm fonctionnent. |
-| 8 | Palier 2 : rendu toujours conforme aux maquettes à 375, 768 et 1280 px. | X | Rendu identique au Projet 1 à 375, 768 et 1280 px. |
-| 9 | F8 à F10 : chargement, erreur, filtre et fiche conformes aux wireframes des états. | X | Chargement, message d'erreur, filtres et fiche vérifiés. |
-| 10 | Validateur W3C : 0 erreur. | X | Aucune erreur détectée sur les 6 pages. |
-| 11 | README : voie, versions, scripts, lancement, questions, déclaration IA. | X | Les informations du Projet 2 sont renseignées. |
-| 12 | Tags p2-semaine-1 et p2-semaine-2 présents sur GitHub (git ls-remote --tags origin). | X | p2-semaine-1 présent depuis le 11/12 et p2-semaine-2 présent depuis le 18/12. |
+| Date | Question | Réponse |
+|---|---|---|
+| 09/12/26 | **R10 : Charte éditoriale**<br>Je n'ai pas trouvé la charte éditoriale dans les documents. Pouvez-vous me la transmettre pour les messages d'erreur des formulaires de contact et de la lettre d'information ?<br>Sinon, pouvez-vous me donner les messages à afficher pour :<br>- Nom non renseigné.<br>- E-mail vide ou invalide.<br>- Message vide ou trop court.<br>- Consentement non coché.<br>- E-mail de la lettre d'information vide ou invalide. | **Réponse :**<br>- elle n'existe pas encore :<br>- « Ce champ est obligatoire. »<br>- « Saisissez une adresse e-mail valide, par exemple nom@domaine.fr »<br>- « Votre message dépasse la longueur autorisée. »<br>- « Merci d'accepter l'utilisation de vos données pour envoyer le formulaire. » |
+| 09/12/26 | **R11 : Longueur du message**<br>Pouvez-vous me communiquer le nombre maximum de caractères autorisés pour le message ? | **Réponse :** « 800 » |
+| 09/12/26 | **R12 : Ordre des expositions temporaires**<br>Vous indiquez que les expositions temporaires doivent suivre « l'ordre habituel du Muséum ». Quel ordre souhaitez-vous ?<br>- Date de début : plus ancienne ou plus récente en premier.<br>- Date de fin : plus ancienne ou plus récente en premier.<br>- Ordre alphabétique.<br>- Ordre défini par le Muséum. | **Réponse :** « celle qui se termine le plus tôt en premier » |
+| 09/12/26 | **Nocturnes : Indicateur d'ouverture**<br>Le bandeau annonce une nocturne gratuite chaque premier jeudi du mois jusqu'à 21 h, mais le fichier horaires.json indique une fermeture à 18 h le jeudi.<br>Quelle information dois-je prendre en compte ?<br>- Suivre uniquement le JSON.<br>- Prendre en compte les nocturnes jusqu'à 21 h. Si oui, quelle est l'heure de la dernière entrée ?<br>- Le bandeau n'est-il plus à jour ? | **Réponse :** « c'est une exception le premier jeudi du mois »<br><br>Le client n'a pas précisé l'heure de la dernière entrée. J'ai donc appliqué la règle générale du fichier horaires.json : dernière entrée 45 minutes avant la fermeture, soit 20 h 15. |
+| 09/12/26 | **Confirmation de la lettre d'information**<br>Sur la planche 1, le message de confirmation est indiqué entre crochets. Pouvez-vous me communiquer le texte exact à afficher après l'inscription ? | **Réponse :** « le même que pour le contact » |
 
 **Remarque :** Le client a demandé d'utiliser le même message de confirmation que pour le formulaire de contact. J'ai remarqué que ce message parle de « message préparé », ce qui ne correspond pas exactement à une inscription à la lettre d'information. J'ai néanmoins conservé le texte demandé par le client.
 
@@ -148,18 +139,18 @@ En dehors de ces cas, le code des modules JavaScript, le HTML, le CSS, les texte
 
 | # | Point de contrôle | OK ? | Commentaire |
 |---|---|---|---|
-| 1 | F1 à F6 : tous les critères d'acceptation vérifiés. | X | Vérifiés avant le tag p2-semaine-1, puis revérifiés le 17/12/2026 après la migration Sass (bandeau, formulaire, lettre d'information, indicateur d'ouverture). |
-| 2 | F2 : les neuf cas du tableau de test donnent le texte attendu. | X | Les 9 cas du tableau et le cas de la nocturne donnent le texte attendu. |
-| 3 | Aucune erreur dans la console, sur chaque page. | X | 0 erreur sur les 6 pages, à 375, 768 et 1280 px. |
-| 4 | Tout fonctionne au clavier ; focus visible et jamais perdu. | X | Filtre (Entrée et Espace), fiche (Échap et bouton « Fermer la fiche »), formulaires et bandeau testés au clavier. Le focus revient sur le bouton « En savoir plus » à la fermeture de la fiche. |
-| 5 | Messages et statuts annoncés (régions de statut, aria-invalid, aria-pressed, aria-expanded). | X | role="status" sur l'indicateur d'ouverture, les messages de succès, le compteur de caractères, le chargement et le nombre d'expositions. aria-invalid sur les champs en erreur, aria-pressed sur les boutons du filtre, aria-expanded sur le menu (Bootstrap). |
-| 6 | Remarques du client R10 à R15 traitées, questions notées dans le README. | X | R10, R11 et R12 : questions et réponses notées ci-dessus. R13 : concerne l'agenda du palier 3, non réalisé. R14 : le message de remerciement est identique à la maquette. R15 : versions vérifiées le 17/12/2026, voir « Versions utilisées ». |
-| 7 | Palier 2 : CSS compilé (voie A ou B), scripts npm build:css et watch:css fonctionnels. | X | Voie A : Bootstrap 5.3.9 compilé avec Sass 1.109.0. Les deux scripts fonctionnent. Plus de lien CDN pour le CSS. |
-| 8 | Palier 2 : rendu toujours conforme aux maquettes à 375, 768 et 1280 px. | X | Rendu comparé avant et après la migration Sass sur les 6 pages : identique au projet 1. |
-| 9 | F8 à F10 : chargement, erreur, filtre et fiche conformes aux wireframes des états. | X | Message de chargement, message d'erreur testé avec un fichier introuvable (« 0 expositions »), filtre avec compteur, fiche en dialog pleine largeur sur mobile. |
-| 10 | Validateur W3C : 0 erreur. | X | 0 erreur et 0 avertissement sur les 6 pages (17/12/2026). |
-| 11 | README : voie, versions, scripts, lancement, questions, déclaration IA. | X | Toutes les sections sont présentes. |
-| 12 | Tags p2-semaine-1 et p2-semaine-2 présents sur GitHub (git ls-remote --tags origin). |  | p2-semaine-1 présent depuis le 11/12/2026. p2-semaine-2 à poser le 18/12/2026. |
+| 1 | F1 à F6 : tous les critères d'acceptation vérifiés. | X | Les fonctionnalités du palier 1 ont été vérifiées. |
+| 2 | F2 : les neuf cas du tableau de test donnent le texte attendu. | X | Les 9 cas et la nocturne affichent le résultat attendu. |
+| 3 | Aucune erreur dans la console, sur chaque page. | X | Aucune erreur dans la console sur les 6 pages. |
+| 4 | Tout fonctionne au clavier ; focus visible et jamais perdu. | X | Filtres, fiche et formulaires utilisables au clavier. Le focus revient au bouton d'origine après fermeture de la fiche. |
+| 5 | Messages et statuts annoncés (régions de statut, aria-invalid, aria-pressed, aria-expanded). | X | role="status", aria-invalid, aria-pressed et aria-expanded utilisés. |
+| 6 | Remarques du client R10 à R15 traitées, questions notées dans le README. | X | R10 à R12 : questions posées. R13 : palier 3 non réalisé. R14 : message identique demandé. R15 : versions du jour. |
+| 7 | Palier 2 : CSS compilé (voie A ou B), scripts npm build:css et watch:css fonctionnels. | X | Voie A choisie : Bootstrap et Sass. Les deux scripts npm fonctionnent. |
+| 8 | Palier 2 : rendu toujours conforme aux maquettes à 375, 768 et 1280 px. | X | Rendu identique au Projet 1 à 375, 768 et 1280 px. |
+| 9 | F8 à F10 : chargement, erreur, filtre et fiche conformes aux wireframes des états. | X | Chargement, message d'erreur, filtres et fiche vérifiés. |
+| 10 | Validateur W3C : 0 erreur. | X | Aucune erreur détectée sur les 6 pages. |
+| 11 | README : voie, versions, scripts, lancement, questions, déclaration IA. | X | Les informations du Projet 2 sont renseignées. |
+| 12 | Tags p2-semaine-1 et p2-semaine-2 présents sur GitHub (git ls-remote --tags origin). | X | p2-semaine-1 présent depuis le 11/12 et p2-semaine-2 présent depuis le 18/12. |
 
 ---
 
